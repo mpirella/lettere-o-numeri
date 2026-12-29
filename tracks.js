@@ -9,7 +9,8 @@ const TRACKS = [
   "audio": "assets/audio/01.mp3",
   "image": "assets/illustrazioni/01.jpg",
   "alt": "Una busta rossa aperta da cui escono fogli segnati con le lettere dalla a alla e.",
-  "notes": "Quella che poi sarebbe diventata la mia prima moglie passò un anno all’altro capo del mondo. Ci scrivevamo lettere, e ogni lettera ci metteva quindici giorni. Di tanto in tanto ci telefonavamo, a un costo esorbitante, e in pochi minuti quella telefonata azzerava tutto: le lettere ancora in viaggio raccontavano due persone che nel frattempo si erano già dette altro. A ripensarci sembra una storia dell’Ottocento, e invece è successa a me. Stare lontani è difficile anche oggi, immagino, ma almeno ci si vede in faccia."
+  "notes": "Quella che poi sarebbe diventata la mia prima moglie passò un anno all’altro capo del mondo. Ci scrivevamo lettere, e ogni lettera ci metteva quindici giorni. Di tanto in tanto ci telefonavamo, a un costo esorbitante, e in pochi minuti quella telefonata azzerava tutto: le lettere ancora in viaggio raccontavano due persone che nel frattempo si erano già dette altro. A ripensarci sembra una storia dell’Ottocento, e invece è successa a me. Stare lontani è difficile anche oggi, immagino, ma almeno ci si vede in faccia.",
+  "slug": "lettere-o-numeri"
  },
  {
   "id": 2,
@@ -21,7 +22,8 @@ const TRACKS = [
   "audio": "assets/audio/02.mp3",
   "image": "assets/illustrazioni/02.jpg",
   "alt": "Un'onda rossa attraversa un cerchio, un quadrato e una forma che si scompone in pixel.",
-  "notes": "Credo che la mia sia una generazione fortunatissima, forse pari solo a quelle che hanno visto arrivare il fuoco o l’elettricità. C’è chi si sente sfortunato, perché gli tocca correre dietro a una tecnologia che va velocissima. Io la vedo al contrario: siamo testimoni di due mondi, uno antico e uno che ancora non conosciamo. Il bello è continuare a cavalcare l’onda senza farsi sopraffare. Costa energia, fatica e un po’ di invenzione, ma dalla riva si vede molto meno."
+  "notes": "Credo che la mia sia una generazione fortunatissima, forse pari solo a quelle che hanno visto arrivare il fuoco o l’elettricità. C’è chi si sente sfortunato, perché gli tocca correre dietro a una tecnologia che va velocissima. Io la vedo al contrario: siamo testimoni di due mondi, uno antico e uno che ancora non conosciamo. Il bello è continuare a cavalcare l’onda senza farsi sopraffare. Costa energia, fatica e un po’ di invenzione, ma dalla riva si vede molto meno.",
+  "slug": "tenere-l-onda"
  },
  {
   "id": 3,
@@ -33,7 +35,8 @@ const TRACKS = [
   "audio": "assets/audio/03.mp3",
   "image": "assets/illustrazioni/03.jpg",
   "alt": "Due finestrini affiancati, attraversati dalla stessa linea di paesaggio.",
-  "notes": "È successo davvero. Ero un ragazzo e andavo in treno a trovare mia madre, che era via per gli esami di maturità, forse a Pesaro. Il treno era fermo in mezzo ai campi di grano, con le cicale dappertutto, e i finestrini allora si potevano aprire. Sul binario accanto passò un altro treno. La canzone non lo dice, ma passava lento: abbastanza lento perché una ragazza affacciata come me mi guardasse, e ci sorridessimo. Forse ci siamo anche detti ciao. Io me la ricordo ancora. Lei, chissà."
+  "notes": "È successo davvero. Ero un ragazzo e andavo in treno a trovare mia madre, che era via per gli esami di maturità, forse a Pesaro. Il treno era fermo in mezzo ai campi di grano, con le cicale dappertutto, e i finestrini allora si potevano aprire. Sul binario accanto passò un altro treno. La canzone non lo dice, ma passava lento: abbastanza lento perché una ragazza affacciata come me mi guardasse, e ci sorridessimo. Forse ci siamo anche detti ciao. Io me la ricordo ancora. Lei, chissà.",
+  "slug": "il-treno-di-fronte"
  },
  {
   "id": 4,
@@ -45,7 +48,8 @@ const TRACKS = [
   "audio": "assets/audio/04.mp3",
   "image": "assets/illustrazioni/04.jpg",
   "alt": "Fili blu e rossi intrecciati in una scheda perforata, che ne escono come pixel.",
-  "notes": "È il seguito del treno di fronte: la stessa scintilla tra sconosciuti, con le parole al posto degli sguardi. Prima dei social ci si incontrava in rete con dei nomi buffi, e dietro lo schermo si poteva essere chiunque, anche completamente se stessi. Contava solo come scrivevi, e le affinità nascevano da lì. La musica aveva preso una strada un po’ africana, così ho chiesto a ChatGPT di riscrivere alcuni versi in swahili. Non lo parlo, ma mi piace che le stesse parole, alla fine, facciano un viaggio così lungo."
+  "notes": "È il seguito del treno di fronte: la stessa scintilla tra sconosciuti, con le parole al posto degli sguardi. Prima dei social ci si incontrava in rete con dei nomi buffi, e dietro lo schermo si poteva essere chiunque, anche completamente se stessi. Contava solo come scrivevi, e le affinità nascevano da lì. La musica aveva preso una strada un po’ africana, così ho chiesto a ChatGPT di riscrivere alcuni versi in swahili. Non lo parlo, ma mi piace che le stesse parole, alla fine, facciano un viaggio così lungo.",
+  "slug": "tessiture-digitali"
  },
  {
   "id": 5,
@@ -53,11 +57,12 @@ const TRACKS = [
   "duration": 204.56,
   "style": "Electro swing",
   "side": "A",
-  "lyrics": "All'inizio del nuovo secolo\npensavamo di essere tutti lì.\nAvevamo nomi improbabili\ne non sempre conoscevamo\nle nostre facce.\n\nCi dicevano che dietro quei nomi\npoteva nascondersi chiunque.\nA noi sembrava proprio\nuna delle cose più interessanti.\n\nA volte ci nascondevamo\nper dire la verità.\n\nCi sembrava di avere aperto\nuna finestra sul mondo.\nEra soltanto una stanza\nin cui ci somigliavamo un po'.\n\nImmaginavamo una tempesta magnetica\nche ammazzasse la rete,\nannichilisse i server,\noscurasse gli schermi,\nzittisse i canali.\n\nImmaginavamo di ritrovarci\nnelle strade, nei bar, nelle piazze,\nstrette di mano e sguardi sinceri,\ncarta, penna e postini in bicicletta.\n\nPoi Internet è entrata nelle tasche\ne sono comparsi i nomi e i cognomi,\nle fotografie, le famiglie,\ni colleghi, i vicini di casa.\n\nAnche quelli che un tempo\ntrovavano piuttosto strano\nil nostro modo di conoscerci\nora ci dicono buongiorno\ntutte le mattine.\n\nNon occorreva più nascondersi.\nSi poteva finalmente\nfingere di essere se stessi.\n\nAvevamo conosciuto sconosciuti\ncon cui non avevamo amici in comune.\nAdesso l'infinita rete del mondo\nci suggerisce di incontrare\nquelli che conosciamo già.\n\nE abbiamo scoperto\ndi conoscere assai poco\nalcune vecchie conoscenze.\nNon le avevamo mai sentite\nparlare tutti i giorni\ndi qualunque cosa.\n\nLa piazza è entrata nella rete.\nTutta la piazza.\nAnche quelli con cui\nnon ci saremmo mai fermati a parlare.\n\nSiamo persone,\nprima di tutto persone.\nSu questo non ci siamo sbagliati.\n\nMa se arrivasse quella tempesta,\nprima di scendere in piazza,\nguarderei chi c'è.",
+  "lyrics": "All'inizio del nuovo secolo\npensavamo di essere tutti lì.\nAvevamo nomi improbabili\ne non sempre conoscevamo\nle nostre facce.\n\nCi dicevano che dietro quei nomi\npoteva nascondersi chiunque.\nA noi sembrava proprio\nuna delle cose più interessanti.\n\nA volte ci nascondevamo\nper dire la verità.\n\nCi sembrava di avere aperto\nuna finestra sul mondo.\nEra soltanto una stanza\nin cui ci somigliamo un po'.\n\nImmaginavamo una tempesta magnetica\nche ammazzasse la rete,\nannichilisse i server,\noscurasse gli schermi,\nzittisse i canali.\n\nImmaginavamo di ritrovarci\nnelle strade, nei bar, nelle piazze,\nstrette di mano e sguardi sinceri,\ncarta, penna e postini in bicicletta.\n\nPoi Internet è entrata nelle tasche\ne sono comparsi i nomi e i cognomi,\nle fotografie, le famiglie,\ni colleghi, i vicini di casa.\n\nAnche quelli che un tempo\ntrovavano piuttosto strano\nil nostro modo di conoscerci\nora ci dicono buongiorno\ntutte le mattine.\n\nNon occorreva più nascondersi.\nSi poteva finalmente\nfingere di essere se stessi.\n\nAvevamo conosciuto sconosciuti\ncon cui non avevamo amici in comune.\nAdesso l'infinita rete del mondo\nci suggerisce di incontrare\nquelli che conosciamo già.\n\nE abbiamo scoperto\ndi conoscere assai poco\nalcune vecchie conoscenze.\nNon le avevamo mai sentite\nparlare tutti i giorni\ndi qualunque cosa.\n\nLa piazza è entrata nella rete.\nTutta la piazza.\nAnche quelli con cui\nnon ci saremmo mai fermati a parlare.\n\nSiamo persone,\nprima di tutto persone.\nSu questo non ci siamo sbagliati.\n\nMa se arrivasse quella tempesta,\nprima di scendere in piazza,\nguarderei chi c'è.",
   "audio": "assets/audio/05.mp3",
   "image": "assets/illustrazioni/05.jpg",
   "alt": "Una cartella d'archivio con venti punti blu ordinati e un punto rosso rimasto fuori.",
-  "notes": "È la sorella di Tessiture digitali, qualche anno dopo. All’epoca, l’idea di mettere in rete nome e cognome mi sembrava una cosa fuori dal mondo. Poi sono arrivati gli smartphone e i social, e la vita di sempre si è trasferita lì dentro, con le sue dinamiche e le sue conoscenze. Oggi in rete parliamo soprattutto con chi conosciamo già, e leggiamo ogni giorno persone con cui non avremmo niente da dirci. Se una tempesta magnetica fermasse tutto, prima di scendere in piazza sarei molto selettivo. È un ragionamento un po’ snob, me ne rendo conto."
+  "notes": "È la sorella di Tessiture digitali, qualche anno dopo. All’epoca, l’idea di mettere in rete nome e cognome mi sembrava una cosa fuori dal mondo. Poi sono arrivati gli smartphone e i social, e la vita di sempre si è trasferita lì dentro, con le sue dinamiche e le sue conoscenze. Oggi in rete parliamo soprattutto con chi conosciamo già, e leggiamo ogni giorno persone con cui non avremmo niente da dirci. Se una tempesta magnetica fermasse tutto, prima di scendere in piazza sarei molto selettivo. È un ragionamento un po’ snob, me ne rendo conto.",
+  "slug": "siamo-persone"
  },
  {
   "id": 6,
@@ -69,7 +74,8 @@ const TRACKS = [
   "audio": "assets/audio/06.mp3",
   "image": "assets/illustrazioni/06.jpg",
   "alt": "Un profilo blu che parla in numeri rossi.",
-  "notes": "Viviamo in un mondo in cui quello che facciamo viene registrato e poi usato per suggerirci che cosa fare dopo. È un cerchio, e da dentro non si capisce dove cominci. Passato e futuro si mescolano: chi sono stato, chi sono, chi qualcuno ha già previsto che diventerò. Così ogni tanto, davanti a una scelta qualunque, mi viene il dubbio: l’ho fatta io, o era già lì ad aspettarmi? La canzone prende quel dubbio e lo manda in giro per il quartiere, a comprare un caffè."
+  "notes": "Viviamo in un mondo in cui quello che facciamo viene registrato e poi usato per suggerirci che cosa fare dopo. È un cerchio, e da dentro non si capisce dove cominci. Passato e futuro si mescolano: chi sono stato, chi sono, chi qualcuno ha già previsto che diventerò. Così ogni tanto, davanti a una scelta qualunque, mi viene il dubbio: l’ho fatta io, o era già lì ad aspettarmi? La canzone prende quel dubbio e lo manda in giro per il quartiere, a comprare un caffè.",
+  "slug": "il-dato-e-tratto"
  },
  {
   "id": 7,
@@ -81,7 +87,8 @@ const TRACKS = [
   "audio": "assets/audio/07.mp3",
   "image": "assets/illustrazioni/07.jpg",
   "alt": "Un modulo con cerchi e quadrati in fila e una forma irregolare che non entra nello spazio previsto.",
-  "notes": "È una canzone surreale, ma ci ho messo dentro poca fantasia. Moduli da compilare, risponditori automatici, premi uno, premi due: una burocrazia vecchia, rifatta dagli informatici. Qualcuno ha deciso in anticipo quali risposte esistono, e a noi tocca assomigliare a una di quelle. Il posto per essere persone, con una vita che sta stretta nelle caselle, quando c’è si chiama «Altro». È parente stretta del Dato è tratto: lì i dati ci precedono, qui ci tocca entrarci dentro."
+  "notes": "È una canzone surreale, ma ci ho messo dentro poca fantasia. Moduli da compilare, risponditori automatici, premi uno, premi due: una burocrazia vecchia, rifatta dagli informatici. Qualcuno ha deciso in anticipo quali risposte esistono, e a noi tocca assomigliare a una di quelle. Il posto per essere persone, con una vita che sta stretta nelle caselle, quando c’è si chiama «Altro». È parente stretta del Dato è tratto: lì i dati ci precedono, qui ci tocca entrarci dentro.",
+  "slug": "altro-specificare"
  },
  {
   "id": 8,
@@ -384,7 +391,8 @@ const TRACKS = [
   "image": "assets/illustrazioni/08.jpg",
   "alt": "Due profili, uno blu e uno rosso, si parlano scambiandosi lettere.",
   "notes": "Nasce da un testo che avevo scritto sulla natura maschile dell’intelligenza artificiale. Parlo di come è impostata: i valori che la guidano sono l’efficienza, la velocità, la potenza di calcolo, la previsione. Mi ero chiesto che cosa sarebbe successo se l’avesse progettata una donna, in un mondo pensato al femminile, partendo dalla comprensione, dalla solidarietà, dallo spazio lasciato alle differenze. Una risposta non ce l’ho. Ho messo la domanda in bocca a due personaggi d’opera buffa, perché il ragionamento è serio e un po’ di leggerezza gli fa bene.",
-  "subtitle": "Opera buffa"
+  "subtitle": "Opera buffa",
+  "slug": "l-intelligenza-del-contrario"
  },
  {
   "id": 9,
@@ -396,7 +404,8 @@ const TRACKS = [
   "audio": "assets/audio/09.mp3",
   "image": "assets/illustrazioni/09.jpg",
   "alt": "Quattro cartellini di grandezza decrescente su un nastro trasportatore.",
-  "notes": "Il mondo si divide in calcolatori e calcolati, e noi siamo i calcolati. Tutto quello che facciamo, cerchiamo, guardiamo e compriamo diventa materia prima per un’industria enorme. È un lavoro vero e proprio: produciamo dalla mattina alla sera, anche in vacanza, senza essere mai stati assunti e senza che nessuno ci paghi. Anzi, spesso ringraziamo per il servizio. Mi è sembrato giusto raccontarla come si raccontavano le fabbriche di una volta, solo che da questa non si esce mai."
+  "notes": "Il mondo si divide in calcolatori e calcolati, e noi siamo i calcolati. Tutto quello che facciamo, cerchiamo, guardiamo e compriamo diventa materia prima per un’industria enorme. È un lavoro vero e proprio: produciamo dalla mattina alla sera, anche in vacanza, senza essere mai stati assunti e senza che nessuno ci paghi. Anzi, spesso ringraziamo per il servizio. Mi è sembrato giusto raccontarla come si raccontavano le fabbriche di una volta, solo che da questa non si esce mai.",
+  "slug": "la-fabbrica-senza-cancelli"
  },
  {
   "id": 10,
@@ -408,7 +417,8 @@ const TRACKS = [
   "audio": "assets/audio/10.mp3",
   "image": "assets/illustrazioni/10.jpg",
   "alt": "Un nastro rosso e blu che gira su se stesso come un passo di valzer.",
-  "notes": "Siamo noi a guidare l’algoritmo, o è lui che guida noi? Lui impara da quello che desideriamo e ce lo propone un attimo prima, noi lo seguiamo, e seguendolo gli insegniamo il passo successivo. Più che un inseguimento mi sembrava un ballo. Così ho immaginato un valzer senza fine con una signora vestita di veli e di pizzi, che non si lascia mai vedere in viso. Si gira, si gira, e a un certo punto smetti di chiederti chi conduce. Forse è proprio lì che dovresti ricominciare a chiedertelo."
+  "notes": "Siamo noi a guidare l’algoritmo, o è lui che guida noi? Lui impara da quello che desideriamo e ce lo propone un attimo prima, noi lo seguiamo, e seguendolo gli insegniamo il passo successivo. Più che un inseguimento mi sembrava un ballo. Così ho immaginato un valzer senza fine con una signora vestita di veli e di pizzi, che non si lascia mai vedere in viso. Si gira, si gira, e a un certo punto smetti di chiederti chi conduce. Forse è proprio lì che dovresti ricominciare a chiedertelo.",
+  "slug": "chi-conduce-chi"
  },
  {
   "id": 11,
@@ -420,7 +430,8 @@ const TRACKS = [
   "audio": "assets/audio/11.mp3",
   "image": "assets/illustrazioni/11.jpg",
   "alt": "Due figure quasi uguali, una dal contorno preciso e una dal contorno incerto, accanto a un punto esclamativo.",
-  "notes": "È un gioco su un dibattito che si sta scaldando: le cose fatte a mano sarebbero vere e creative, quelle fatte con l’intelligenza artificiale tutte finte, tutte di plastica. Eppure di romanzi, articoli, musiche e immagini bruttissimi gli esseri umani ne hanno sempre prodotti in abbondanza, senza l’aiuto di nessuno. E c’è chi, con idee e creatività, usa queste macchine per fare cose affascinanti. Io sposterei la domanda: se una canzone è bella la riascolto, se è brutta è brutta. Vale anche per questa."
+  "notes": "È un gioco su un dibattito che si sta scaldando: le cose fatte a mano sarebbero vere e creative, quelle fatte con l’intelligenza artificiale tutte finte, tutte di plastica. Eppure di romanzi, articoli, musiche e immagini bruttissimi gli esseri umani ne hanno sempre prodotti in abbondanza, senza l’aiuto di nessuno. E c’è chi, con idee e creatività, usa queste macchine per fare cose affascinanti. Io sposterei la domanda: se una canzone è bella la riascolto, se è brutta è brutta. Vale anche per questa.",
+  "slug": "bravo-si-sente"
  },
  {
   "id": 12,
@@ -432,7 +443,8 @@ const TRACKS = [
   "audio": "assets/audio/12.mp3",
   "image": "assets/illustrazioni/12.jpg",
   "alt": "Tre punti dentro una cornice e un punto rosso rimasto fuori.",
-  "notes": "È forse la canzone più enigmatica del disco. C’è sempre qualcosa che resta fuori: dai dati, dalle istruzioni, da tutto quello che serve a una macchina per ragionare. È la parte più umana, quella che passa tra le persone mentre parlano. Con l’intelligenza artificiale io dialogo di continuo e raramente do ordini precisi, forse per lasciare entrare un po’ di quella parte. Porta incertezza e variabilità, e i risultati diventano più interessanti. In fondo è il fascino degli esseri umani."
+  "notes": "È forse la canzone più enigmatica del disco. C’è sempre qualcosa che resta fuori: dai dati, dalle istruzioni, da tutto quello che serve a una macchina per ragionare. È la parte più umana, quella che passa tra le persone mentre parlano. Con l’intelligenza artificiale io dialogo di continuo e raramente do ordini precisi, forse per lasciare entrare un po’ di quella parte. Porta incertezza e variabilità, e i risultati diventano più interessanti. In fondo è il fascino degli esseri umani.",
+  "slug": "quello-che-resta-fuori"
  },
  {
   "id": 13,
@@ -444,6 +456,7 @@ const TRACKS = [
   "audio": "assets/audio/13.mp3",
   "image": "assets/illustrazioni/13.jpg",
   "alt": "Un orologio la cui lancetta diventa una barra di caricamento quasi completa.",
-  "notes": "I computer hanno cambiato la nostra idea del tempo e del fare. Il paradosso è che la macchina ti dice: guarda quanto tempo ti faccio risparmiare, intanto resta in attesa. E mentre aspetti ti racconta che cosa starebbe facendo. I gerundi assurdi della canzone vengono da lì: sono quelli che Claude mostra mentre lavora, inventati probabilmente da qualche nerd. Poi c’è la voce al telefono che si scusa perché il sistema è lento. A quel punto siamo in due, uno da ciascuna parte, ad aspettare la stessa macchina."
+  "notes": "I computer hanno cambiato la nostra idea del tempo e del fare. Il paradosso è che la macchina ti dice: guarda quanto tempo ti faccio risparmiare, intanto resta in attesa. E mentre aspetti ti racconta che cosa starebbe facendo. I gerundi assurdi della canzone vengono da lì: sono quelli che Claude mostra mentre lavora, inventati probabilmente da qualche nerd. Poi c’è la voce al telefono che si scusa perché il sistema è lento. A quel punto siamo in due, uno da ciascuna parte, ad aspettare la stessa macchina.",
+  "slug": "un-altro-tempo"
  }
 ];

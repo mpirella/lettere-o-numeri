@@ -169,7 +169,10 @@ function syncStatus(){
  $("playStatus").textContent=flipping?"Sto girando il disco.":cue?"La puntina si sta posizionando…":startingAudio?"Puntina sul disco · attendo l’audio…":running?(selected.audio?"In riproduzione.":"Riproduzione simulata."):playbackError|| (finished?"Fine del lato. Gira il disco.":needleDown?"In pausa, la puntina è sul disco.":"Disco fermo.");
  syncSongButton();
 }
-function syncSongButton(){const b=$("songPlay");if(b)b.textContent=selected.id!==detail.id?"Posa la puntina":active()?"Solleva la puntina":needleDown?"Riprendi":"Posa la puntina"}
+function syncSongButton(){
+ const here=selected.id===detail.id,on=here&&active(),text=on?"Solleva la puntina":here&&needleDown?"Riprendi":"Posa la puntina";
+ $("songPlay").classList.toggle("playing",on);if($("songPlayText").textContent!==text)$("songPlayText").textContent=text;
+}
 // Play or stop from the lyrics without leaving them: the page stays where it is,
 // even if the record has to be taken out of its sleeve and the deck above grows.
 function playHere(t){
@@ -178,7 +181,7 @@ function playHere(t){
  else if(mounted&&selected.id===t.id&&position>0&&!finished)setPlaying(true);
  else select(t,true);
  const shift=box.getBoundingClientRect().top-before;if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:"instant"});
- $("songPlay")?.focus({preventScroll:true});
+ 
 }
 function stopPlayback({keepNeedle=false}={}){
  ++playToken;cue=null;startingAudio=false;running=false;audio.pause();playbackError="";
@@ -302,11 +305,13 @@ function makeNotes(t){
  section.append(h,p);
  return section;
 }
-function showDetail(t,scroll){detail=t;const d=$("songDetail");d.replaceChildren();let meta=document.createElement("div");meta.className="meta";meta.textContent="Lato "+t.side+" · "+pad(t.id)+" · "+fmt(t.duration);let h=document.createElement("h3");h.textContent=t.title;const under=[];if(t.subtitle){const u=document.createElement("p");u.className="song-subtitle";u.textContent=t.subtitle;under.push(u)}let b=document.createElement("button");b.className="solid";b.id="songPlay";b.onclick=()=>playHere(t);$("songArt").src=t.image;$("songArt").alt=t.alt;let lyric=makeLyrics(t);d.append(meta,h,...under,b,lyric);$("songNotes").replaceChildren(...(t.notes?[makeNotes(t)]:[]));renderAllTracks();syncSongButton();
+function showDetail(t,scroll){detail=t;const d=$("songDetail");d.replaceChildren();let meta=document.createElement("div");meta.className="meta";meta.textContent="Lato "+t.side+" · "+pad(t.id)+" · "+fmt(t.duration);let h=document.createElement("h3");h.textContent=t.title;const under=[];if(t.subtitle){const u=document.createElement("p");u.className="song-subtitle";u.textContent=t.subtitle;under.push(u)}$("songArt").src=t.image;$("songArt").alt=t.alt;let lyric=makeLyrics(t);const line=document.createElement("div"),share=document.createElement("button");line.className="song-line";share.type="button";share.className="song-share";share.textContent="Condividi questo brano";share.onclick=()=>shareLink(publicAddress+t.slug+"/",t.title+" · Martino Pirella");line.append(meta,share);d.append(line,h,...under,lyric);$("songNotes").replaceChildren(...(t.notes?[makeNotes(t)]:[]));renderAllTracks();syncSongButton();
  // Chosen from the list: bring image and text into view, keeping the list visible on wide screens.
  if(scroll){const box=document.querySelector(".songs-layout"),y=box.getBoundingClientRect().top,goal=innerWidth<=720?16:innerHeight*.5;if(y>goal)window.scrollBy({top:y-goal,behavior:reduced?"instant":"smooth"})}
 }
-function route(){const m=location.hash.match(/^#brano-(\d+)$/);if(m){const t=TRACKS.find(t=>t.id===Number(m[1]));if(t){showDetail(t,false);$("brani").scrollIntoView({block:"start"})}}}
+function route(){const m=location.hash.match(/^#brano-(\d+)$/),t=m&&TRACKS.find(t=>t.id===Number(m[1]));if(t){showDetail(t,false);document.querySelector(".songs-layout").scrollIntoView({block:"start"})}}
+// Arriving from a shared link: settle again once everything above has its final height.
+if(/^#brano-/.test(location.hash))window.addEventListener("load",()=>{if(!active())route()},{once:true});
 // The end of a track is an audio event: it also arrives with the screen locked.
 audio.addEventListener("ended",()=>{if(running&&selected.audio)finishTrack()});
 // Paused from outside the page (headphones removed, phone call).
@@ -326,6 +331,7 @@ if("mediaSession" in navigator){
 }
 {const all=total(TRACKS);$("albumTime").textContent="LP · 33⅓ giri · "+Math.floor(Math.round(all)/60)+" min "+pad(Math.round(all)%60)+" s";$("sideATime").textContent="7 brani · "+sideTime("A");$("sideBTime").textContent="6 brani · "+sideTime("B")}
 $("start").onclick=()=>setPlaying(!active());
+$("songPlay").onclick=()=>playHere(detail);
 // START/STOP on the deck: with the needle on the record (playing or paused) it stops everything,
 // the arm goes home and the track goes back to its beginning. The player below only pauses.
 $("deckStart").onclick=()=>{
@@ -387,7 +393,21 @@ canvas.addEventListener("pointerup",e=>dropArm(e,false));
 canvas.addEventListener("pointercancel",e=>dropArm(e,true));
 $("lyricLink").onclick=e=>{e.preventDefault();history.replaceState(null,"","#brano-"+selected.id);route()};
 window.addEventListener("hashchange",route);
-$("share").onclick=async()=>{try{if(navigator.share){await navigator.share({title:document.title,url:location.href});return}await navigator.clipboard.writeText(location.href);toast("Link copiato")}catch(e){if(e.name!=="AbortError")toast("Copia l'indirizzo dalla barra del browser.")}};
+// Share the public address, wherever the page was opened from. Without https the browser
+// offers neither the share panel nor the clipboard: then an old-fashioned copy does the job.
+function copyText(s){
+ const a=document.createElement("textarea");a.value=s;a.readOnly=true;a.style.cssText="position:fixed;top:0;left:0;opacity:0;font-size:16px";
+ const back=document.activeElement;document.body.append(a);a.focus({preventScroll:true});a.select();a.setSelectionRange(0,s.length);
+ let ok=false;try{ok=document.execCommand("copy")}catch{}a.remove();back?.focus?.({preventScroll:true});return ok;
+}
+async function shareLink(url,title){
+ if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({title,url});return}catch(e){if(e.name==="AbortError")return}}
+ let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch{ok=copyText(url)}
+ toast(ok?"Link copiato, ora puoi incollarlo dove vuoi.":url);
+}
+// The header shares the whole record; next to each title, the page of that song.
+const publicAddress=document.querySelector("link[rel=canonical]").href;
+$("share").onclick=()=>shareLink(publicAddress,document.title);
 function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2600)}
 // A single record artwork serves both the flying record and the platter.
 function platterBox(){const rect=canvas.getBoundingClientRect();return {x:rect.left+CX*rect.width/W,y:rect.top+CY*rect.height/H,size:(R*2+4)*rect.width/W}}

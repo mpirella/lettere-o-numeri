@@ -103,3 +103,15 @@
 @media(prefers-reduced-motion:reduce){.other-link img{transition:none}.other-link:hover img{transform:none}}
 /* Larger touch area for the small START/STOP on phones. */
 .physical-start::after{content:"";position:absolute;inset:-12px -10px}
+/* Image and play button side by side; the button drops below when the column is narrow. */
+.art-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 20px}
+.art-row .song-art{flex:0 0 auto}
+.song-play{flex:1 1 190px;display:flex;align-items:center;justify-content:center;gap:13px;min-height:62px;padding:10px 14px;background:var(--ink);color:white;font-size:17px;font-weight:700;line-height:1.2;transition:background .15s}
+@media(hover:hover){.song-play:hover{background:var(--accent)}}
+.song-play-icon{flex:none;width:0;height:0;border-left:15px solid currentColor;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.song-play.playing .song-play-icon{width:15px;height:15px;border:0;background:currentColor}
+.song-detail .lyric{margin-top:22px}
+@media(max-width:720px){.song-play{flex-basis:100%}}
+.song-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px}
+.song-share{padding:4px 0;font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.song-share:hover{color:var(--accent)}
