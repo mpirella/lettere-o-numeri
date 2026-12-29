@@ -436,11 +436,11 @@ const TRACKS = [
  {
   "id": 12,
   "title": "Quello che resta fuori",
-  "duration": 193.41,
+  "duration": 191.45,
   "style": "Musica da camera araba",
   "side": "B",
   "lyrics": "In quella fotografia\nci siamo tutti,\ntranne la persona\na cui stavo sorridendo.\n\nEra dall'altra parte\ndella macchina fotografica.\nSenza di lei\navrei avuto un'altra faccia.\n\nLa distanza fra due case\nsi misura in pochi metri.\nNon dice quanto sia difficile\nbussare a una di quelle porte.\n\nLa strada più lunga\nl'avevamo scelta apposta,\nper avere ancora cinque minuti\nprima di salutarci.\n\nQuello che resta fuori\nnon è sempre poca cosa.\nA volte è ciò che tiene insieme\ntutto quello che c'è dentro.\n\nCi sono tutte le parole\ndi quella conversazione,\nma non il tempo che è passato\nprima di una risposta.\n\nCi sono tutti i nomi\nscritti sull'elenco degli invitati,\nma nessuna traccia\ndi chi avremmo voluto invitare.\n\nHo conservato la ricevuta\ndi un viaggio di molti anni fa.\nC'è scritto quanto mi è costato,\nnon quanto mi è rimasto.\n\nQuello che resta fuori\nnon è sempre poca cosa.\nA volte è ciò che tiene insieme\ntutto quello che c'è dentro.\n\nE forse anch'io,\nquando racconto la mia vita,\nlascio fuori qualcosa\nsenza sapere che cosa.",
-  "audio": "assets/audio/12.mp3?v=9648b209",
+  "audio": "assets/audio/12.mp3?v=d04ef572",
   "image": "assets/illustrazioni/12.jpg",
   "alt": "Tre punti dentro una cornice e un punto rosso rimasto fuori.",
   "notes": "È forse la canzone più enigmatica del disco. C’è sempre qualcosa che resta fuori: dai dati, dalle istruzioni, da tutto quello che serve a una macchina per ragionare. È la parte più umana, quella che passa tra le persone mentre parlano. Con l’intelligenza artificiale io dialogo di continuo e raramente do ordini precisi, forse per lasciare entrare un po’ di quella parte. Porta incertezza e variabilità, e i risultati diventano più interessanti. In fondo è il fascino degli esseri umani.",
