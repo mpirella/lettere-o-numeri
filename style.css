@@ -1,0 +1,105 @@
+:root{--ink:#1b1b19;--paper:#f8f7f4;--line:#d5d3cf;--accent:#af482e;--muted:#6d6a64}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.55}button,input,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.site-header{padding:18px 4%;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);font-size:17px;position:sticky;top:0;background:rgba(248,247,244,.97);z-index:10}.brand{font-weight:700;white-space:nowrap}nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.nav-button{padding:0;font-size:17px}main{max-width:1540px;padding:38px 4% 0;margin:auto}.intro{margin-bottom:26px}.eyebrow{font-size:15px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;gap:16px}.provisional{font-weight:400;letter-spacing:.025em;text-transform:none;color:var(--muted)}h1{font-size:clamp(54px,9.3vw,150px);line-height:.98;letter-spacing:-.075em;margin:19px 0 12px;font-weight:800}h1 span,.book-cover strong span{color:var(--accent)}.subtitle{display:flex;justify-content:space-between;align-items:center;gap:20px}.subtitle p{margin:0;font-size:clamp(18px,1.9vw,24px);letter-spacing:-.025em}.subtitle>span{font-size:16px;color:var(--muted);white-space:nowrap}.listening{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:clamp(28px,4vw,62px);align-items:start;border-top:1px solid var(--ink);padding-top:14px}.deck-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;letter-spacing:.08em;font-weight:700;padding-bottom:10px}.deck-top span:last-child{font-weight:400;letter-spacing:0;color:var(--muted)}.deck-wrap{container-type:inline-size;position:relative;line-height:0;filter:drop-shadow(0 13px 10px #0002)}canvas{display:block;width:100%;height:auto;cursor:pointer;border-radius:4px}.physical-start{position:absolute;left:3.2%;bottom:3.2%;width:11.8%;height:6.54%;padding:0;display:flex;align-items:center;justify-content:center;flex-direction:column;line-height:1.04;font-size:clamp(7px,1.55cqw,18px);font-weight:bold;box-shadow:0 2px 3px #0008,inset 0 1px 2px white;background:linear-gradient(145deg,#d9dbda,#909393);border:1px solid #060809;border-radius:2px;letter-spacing:.055em;color:#242525}.physical-start:active{transform:translateY(1px)}.controls{display:flex;align-items:center;gap:18px;padding:20px 0 13px;border-bottom:1px solid var(--line)}.round-btn{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:var(--ink);color:white}.play-icon{width:0;height:0;border-left:12px solid white;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}.round-btn.playing .play-icon{width:12px;height:16px;border:0;border-left:4px solid white;border-right:4px solid white;margin-left:0}.now{flex:1;min-width:0}.tiny{display:block;font-size:14px;color:var(--muted);letter-spacing:.03em}.now strong{display:block;font-size:18px;line-height:1.25;margin:1px 0 6px}.timeline{display:flex;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted)}input[type=range]{width:100%;flex:1;min-width:0;accent-color:var(--accent);height:4px;cursor:pointer}.flip{display:grid;place-items:center;min-width:90px;padding:8px;border-left:1px solid var(--line);font-size:14px;font-weight:700;line-height:1.3}.flip-symbol{font-size:30px;font-weight:400;line-height:1;color:var(--accent);margin-bottom:6px}.hint{font-size:15px;color:var(--muted);margin:10px 0}.hint #playStatus{color:var(--accent)}.panel-top{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 14px}.panel-top h2{font-size:32px;line-height:1;letter-spacing:-.045em;margin:0}.panel-top>span{font-size:15px;color:var(--muted)}.sides{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);margin-bottom:10px}.side{display:flex;flex-direction:column;align-items:flex-start;padding:12px 14px;text-align:left;line-height:1.4;border-right:1px solid var(--ink)}.side:last-child{border:0}.side.active{background:var(--ink);color:#fff}.side span{font-size:19px;font-weight:700}.side small{font-size:14px;opacity:.76}.tracklist{list-style:none;padding:0;margin:0}.tracklist li{border-bottom:1px solid var(--line)}.track{display:grid;width:100%;grid-template-columns:34px minmax(0,1fr) 42px;gap:8px;align-items:center;text-align:left;padding:13px 7px;line-height:1.22}.track .num{font-family:monospace;font-size:16px;color:var(--muted)}.track .track-title{font-size:18px;font-weight:600;letter-spacing:-.015em}.track .time{font-size:15px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}.track:hover{background:#eae7e2}.track.selected{color:var(--accent);background:#eee5df}.track.selected .num,.track.selected .time{color:var(--accent)}.panel-bottom{margin-top:16px;display:flex;align-items:center;justify-content:space-between;font-size:15px}.panel-bottom a{border-bottom:1px solid var(--ink)}.panel-bottom span{color:var(--muted)}.song-section,.essay-section,.booklet-section,.credits{margin-top:78px;border-top:1px solid var(--ink);padding-top:26px}.section-head h2,.essay-section h2,.booklet-section h2,.credits h2{font-size:clamp(38px,5.2vw,76px);letter-spacing:-.065em;line-height:1.04;margin:14px 0 24px}.songs-layout{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,1.6fr);gap:6%}.all-tracks .group-label{font-size:15px;text-transform:uppercase;font-weight:bold;color:var(--muted);margin:14px 0 5px}.all-tracks button{width:100%;padding:12px 0;text-align:left;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline;line-height:1.35}.all-tracks button:hover,.all-tracks button.selected{color:var(--accent)}.all-tracks button span{font-size:15px;font-variant-numeric:tabular-nums;color:var(--muted)}.song-detail{padding:24px 0 30px 6%;border-left:1px solid var(--line)}.song-detail h3{line-height:1.1;margin:8px 0 8px;font-size:clamp(27px,3vw,42px);letter-spacing:-.04em}.song-detail .meta{font-size:15px;color:var(--muted)}.lyric{white-space:pre-wrap;line-height:1.5;margin:26px 0 0;font-size:19px}.solid{background:var(--ink);color:white;padding:10px 17px;font-size:16px;font-weight:bold;border:1px solid var(--ink)}.solid:hover{background:var(--accent);border-color:var(--accent)}.essay-section{display:grid;grid-template-columns:1fr 1fr;gap:0 6%}.essay-section .eyebrow{grid-column:1/-1}.essay-copy{max-width:680px;font-size:20px}.booklet-section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8%;padding-bottom:18px}.booklet-section p{color:var(--muted)}.text-link{font-size:16px;text-decoration:underline;margin-left:12px}.book-cover{background:#232422;color:#f8f7f4;aspect-ratio:1/1;max-width:300px;padding:7%;box-shadow:6px 6px 0 #d9d4ca;display:flex;flex-direction:column;justify-content:space-between;justify-self:center;line-height:1.15}.book-cover>div{font-size:14px;letter-spacing:.12em}.book-cover strong{font-size:clamp(32px,5vw,57px);letter-spacing:-.065em}.credits{padding-bottom:45px}.credits dl{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1080px}.credits dl>div{border-top:1px solid var(--line);padding-top:10px}dt{font-weight:700;font-size:16px}dd{margin:3px 0;font-size:18px;color:var(--muted)}footer{padding:24px 4%;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;font-size:15px;gap:18px;color:var(--muted)}dialog{width:min(800px,95vw);max-height:90vh;padding:0;border:1px solid var(--line);background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0009}dialog>header{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;background:var(--paper);border-bottom:1px solid var(--line);font-size:16px}dialog header button{text-decoration:underline;padding:4px}#bookPages{padding:30px 8%}.book-page{margin-bottom:45px;break-inside:avoid}.book-page h3{font-size:28px;line-height:1.15}.book-page .lyric{font-size:17px}#toast{position:fixed;bottom:25px;right:25px;background:var(--ink);color:white;padding:12px 20px;display:none;z-index:20}#toast.show{display:block}@media(max-width:900px){.listening{grid-template-columns:minmax(0,1.3fr) minmax(270px,1fr);gap:23px}.site-header nav{gap:14px}.track{padding:10px 4px;grid-template-columns:25px minmax(0,1fr) 36px}.track .track-title{font-size:16px}.track .time{font-size:14px}.controls{gap:10px}.flip{min-width:65px}}@media(max-width:720px){.site-header{position:static;align-items:flex-start;flex-direction:column;gap:10px;padding:15px 5%}.site-header nav{gap:10px 16px;font-size:15px}.nav-button{font-size:15px}main{padding:24px 5% 0}h1{font-size:clamp(49px,12vw,90px);margin-top:14px}.subtitle{align-items:flex-start;flex-direction:column;gap:6px}.subtitle>span{font-size:15px}.listening{display:block}.track-panel{margin-top:25px}.track{padding:13px 7px;grid-template-columns:34px minmax(0,1fr) 40px}.track .track-title{font-size:18px}.track .time{font-size:15px}.songs-layout{display:block}.song-detail{border-left:0;border-top:1px solid var(--ink);padding:24px 0}.essay-section{display:block}.booklet-section{grid-template-columns:1fr;gap:25px}.book-cover{width:65%;padding:8%;justify-self:start}.credits dl{grid-template-columns:1fr}.song-section,.essay-section,.booklet-section,.credits{margin-top:48px}footer nav{gap:12px}.deck-top{font-size:13px}.round-btn{flex-basis:42px;width:42px;height:42px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body>*:not(dialog){display:none!important}dialog[open]{position:static;width:100%;max-height:none;overflow:visible;border:0;margin:0}dialog>header{display:none}#bookPages{padding:0}.book-page{break-before:page;break-inside:auto}}
+@media(min-width:1000px){main{max-width:1320px;padding-top:24px}.intro{margin-bottom:19px}h1{font-size:clamp(72px,7vw,108px);margin:10px 0 7px}.listening{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:44px}.subtitle p{font-size:21px}.deck-top{padding-bottom:7px}.track{padding:10px 7px}.controls{padding-top:13px;padding-bottom:9px}.hint{margin-top:7px}}
+
+
+/* The sleeve and the turntable share the table; their dimensions stay stable
+   while the actual record travels from the sleeve to the platter. */
+[hidden]{display:none!important}
+.album-side{min-width:0;align-self:start}
+.sleeve-panel{width:100%;padding-top:0}
+.sleeve-button{display:block;width:100%;padding:0;text-align:left;position:relative}
+.sleeve-art{position:relative;display:block;isolation:isolate;z-index:41;aspect-ratio:1/1;overflow:hidden;background:#efdfc0;box-shadow:0 10px 24px #0003,2px 3px 1px #0002,inset 0 0 0 1px #ffffff18;transition:box-shadow .22s}
+.sleeve-art img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+.sleeve-art:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #0000000e;box-shadow:inset 0 0 3px #00000015}
+.sleeve-button:hover .sleeve-art{box-shadow:0 16px 31px #0004,2px 3px 1px #0002}
+.sleeve-caption{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:13px;border-bottom:1px solid var(--line);padding-bottom:11px}
+.sleeve-caption strong{display:block;font-size:18px;line-height:1.3}
+.sleeve-caption small{display:block;margin-top:3px;color:var(--muted);font-size:14px}
+.sleeve-action{font-size:32px;font-weight:300;line-height:1;color:var(--accent)}
+.sleeve-button[aria-busy="true"]{cursor:default}
+.record-flight{position:fixed;display:block;z-index:40;pointer-events:none;transform-origin:center;border-radius:50%;filter:drop-shadow(3px 8px 7px #0006);will-change:transform}
+.deck-wrap:not(.mounted) canvas{cursor:default}
+.physical-start:disabled{cursor:default;filter:brightness(.85)}
+.return-record{width:100%;text-align:left;padding:12px 0 4px;margin-top:9px;border-top:1px solid var(--line);font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+#trackPanel:not([hidden]){animation:panel-in .32s ease-out}
+@keyframes panel-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:720px){.sleeve-panel{max-width:440px;margin:20px auto 0}.album-side .track-panel{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){.sleeve-art{transition:none}#trackPanel:not([hidden]){animation:none}}
+
+.site-header{z-index:60}
+.sleeve-top{display:flex;align-items:center;text-align:left}.sleeve-top span:last-child{color:var(--accent);font-weight:bold;text-decoration:underline;text-underline-offset:3px}
+
+/* The opera buffa keeps the typographic conventions of a printed libretto. */
+.lyric.libretto{white-space:normal;container-type:inline-size;font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.libretto-cast{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:13px 0;margin:6px 0 24px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+.cast-heading{font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:14px;color:var(--muted);display:block;margin-bottom:8px}
+.cast-row{display:flex;gap:14px;align-items:baseline;margin:3px 0}
+.cast-row strong{min-width:110px}.cast-row span{color:var(--muted);font-style:italic}
+.libretto-stage{font-style:italic;color:var(--muted);font-size:18px;line-height:1.35;margin:26px 0 14px;padding-top:11px;border-top:1px solid var(--line);break-after:avoid}
+.libretto-turn{display:grid;grid-template-columns:125px minmax(0,1fr);gap:14px;align-items:baseline;margin:0 0 20px;break-inside:avoid}
+.libretto-turn.short-turn{margin-bottom:5px}
+.libretto-speaker{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.4;color:var(--ink);padding-top:2px}
+.libretto-speaker strong{font-variant:small-caps;font-size:17px;letter-spacing:.015em}
+.libretto-speaker em{font-size:13px;font-weight:400;display:block;margin-top:3px;color:var(--muted)}
+.libretto-speaker.donna strong{color:var(--accent)}
+.libretto-verse{white-space:pre-wrap;min-width:0;font-size:19px}
+.libretto-ensemble{break-inside:avoid;margin:28px 0}
+.libretto-ensemble .libretto-stage{margin-bottom:18px}
+.ensemble-voices{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.libretto-turn.in-ensemble{display:block;margin:0}
+.in-ensemble .libretto-speaker{margin-bottom:7px}
+.book-page .libretto-verse{font-size:17px}
+@container(max-width:525px){.libretto-turn{grid-template-columns:108px minmax(0,1fr);gap:10px}.ensemble-voices{grid-template-columns:1fr;gap:16px}}
+@container(max-width:340px){.libretto-turn{display:block;margin-bottom:16px}.libretto-speaker{margin:0 0 4px}.libretto-verse{font-size:18px}.libretto-turn.short-turn{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;margin-bottom:6px}.short-turn .libretto-speaker strong{font-size:15px}}
+
+/* Editorial notes stay distinct from the sung text. */
+.track-notes{margin:24px 0 28px;padding:13px 0 16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.track-notes h4{font-size:16px;letter-spacing:.065em;text-transform:uppercase;margin:0 0 7px;color:#10334d}
+.track-notes p{margin:0;white-space:pre-wrap;line-height:1.55}.track-notes .notes-placeholder{color:var(--muted);font-style:italic;font-size:17px}
+.book-cover-image{display:block;width:min(100%,300px);height:auto;justify-self:center;box-shadow:6px 6px 0 #d9d4ca,0 6px 12px #0001}
+@media(max-width:720px){.book-cover-image{width:min(65%,300px);justify-self:start}}
+
+.booklet-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.booklet-links .solid{display:inline-block;text-decoration:none}.booklet-links .text-link{margin-left:0}
+
+.song-subtitle{margin:-6px 0 18px;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:21px;color:var(--muted)}
+
+/* I brani: the titles in two columns, one per side; below, image and text. */
+.all-tracks{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-bottom:46px}
+.all-tracks button{padding:10px 0}
+.all-tracks button.selected{font-weight:700}
+.songs-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:start}
+.song-visual{position:sticky;top:84px}
+.song-art{display:block;width:min(100%,340px);height:auto;box-shadow:0 1px 2px #0002}
+.song-detail{border-left:0;padding:0;min-width:0}
+.song-detail h3{margin-top:4px}
+@media(max-width:900px){.songs-layout{gap:0 28px}.all-tracks{gap:0 28px}}
+@media(max-width:720px){.all-tracks{grid-template-columns:1fr;margin-bottom:32px}.songs-layout{display:block}.song-visual{position:static}.song-art{width:260px}.song-detail{border-top:0;padding:22px 0 0}}
+.song-visual .track-notes{max-width:480px;margin:22px 0 0;padding:12px 0 0;border-bottom:0}
+.book-cover-link{display:block;width:min(100%,300px);justify-self:center;transition:transform .2s}.book-cover-link .book-cover-image{width:100%}.book-cover-link:hover{transform:translateY(-4px)}
+@media(max-width:720px){.book-cover-link{width:min(65%,300px);justify-self:start}}
+@media(prefers-reduced-motion:reduce){.book-cover-link{transition:none}.book-cover-link:hover{transform:none}}
+.track-notes p+h4{margin-top:18px}
+/* Image and note together can be taller than a small window: then they simply scroll. */
+@media(max-height:900px){.song-visual{position:static}}
+.song-visual .track-notes{max-width:none}.song-visual .track-notes p{font-size:21px;line-height:1.6}.song-visual .track-notes h4{margin-bottom:10px}
+@media(max-width:900px){.song-visual .track-notes p{font-size:19px}}
+/* Same two columns, same gap, as the list of songs above. */
+.essay-section{gap:0 44px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:900px){.essay-section{gap:0 28px}}
+/* Altri progetti: a quiet closing note, on the same two columns. */
+.other-section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 44px;align-items:baseline;margin-top:34px;border-top:1px solid var(--line);padding:26px 0 54px}
+.other-section .eyebrow{grid-column:1/-1;margin-bottom:14px}
+.other-section h2{font-size:30px;line-height:1.15;letter-spacing:-.04em;margin:0}
+.other-section p{margin:0;font-size:20px;line-height:1.5;text-wrap:balance}
+@media(max-width:900px){.other-section{gap:0 28px}}
+@media(max-width:720px){.other-section{display:block}.other-section h2{margin-bottom:10px;font-size:27px}.other-section p{font-size:19px}}
+.other-section{align-items:start}
+.other-link{display:block;width:fit-content;max-width:100%}.other-link h2{white-space:nowrap}.other-link:hover{text-decoration:none}.other-link:hover h2{color:var(--accent)}
+/* The picture never widens the link: it is exactly as wide as the title. */
+.other-link img{display:block;width:0;min-width:100%;height:auto;margin-top:16px;filter:drop-shadow(0 3px 5px #0003);transition:transform .2s}.other-link:hover img{transform:translateY(-3px)}
+.other-section p{padding-top:3px}
+@media(max-width:720px){.other-section p{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.other-link img{transition:none}.other-link:hover img{transform:none}}
+/* Larger touch area for the small START/STOP on phones. */
+.physical-start::after{content:"";position:absolute;inset:-12px -10px}
